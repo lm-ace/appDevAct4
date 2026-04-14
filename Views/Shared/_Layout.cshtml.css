@@ -1,0 +1,22 @@
+﻿.custom-navbar {
+    padding-top: 2px;
+    padding-bottom: 2px;
+    background-color: #ffffff;
+    border-bottom: 3px solid #000000;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+}
+
+    .custom-navbar .navbar-brand {
+        color: #fc5e03;
+    }
+
+
+.footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+

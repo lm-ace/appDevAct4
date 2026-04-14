@@ -1,0 +1,38 @@
+﻿
+.custom-img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+h1 {
+    margin-top: 100px;
+    font-family: 'Libre Baskerville', serif;
+    font-weight: 700;
+    font-size: 70px;
+    color: #fc5e03;
+}
+
+p {
+    font-family: 'Poppins', sans-serif;
+}
+
+.education {
+    margin-top: 100px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 70px;
+    color: #fc5e03;
+}
+
+.carousel-item img {
+    height: 400px;
+    width: 100%;
+    object-fit: contain;
+    border-radius: 30px;
+}
+
+
+.carousel-dark-bg {
+    background-color: #000000;
+}

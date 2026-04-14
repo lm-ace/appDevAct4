@@ -1,0 +1,43 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>myPortfolio</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/AppDev.styles.css" asp-append-version="true" />
+</head>
+<body>
+    <header>
+        <nav class="navbar custom-navbar">
+            <div class="container-fluid align-items-center"> 
+                    <a class="navbar-brand d-flex align-items-center gap-2">
+                        <div class="border rounded-2 border-white p-1 d-inline-block">
+                            <img src="/images/boy.png" alt="Logo" width="40" height="40" class="d-inline-block">
+                        </div>
+                        myPortfolio
+                    </a>
+            </div>
+        </nav>
+    </header>
+
+    
+   <main role="main" class="pb-3">
+      @RenderBody()
+    </main>
+   
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+             myPortfolio 
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
