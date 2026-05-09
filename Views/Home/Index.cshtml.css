@@ -5,16 +5,27 @@
     object-fit: cover;
 }
 
-h1 {
-    margin-top: 100px;
-    font-family: 'Libre Baskerville', serif;
+.hi {
+    margin-top: 280px;
+    font-family: 'Poppins', serif;
     font-weight: 700;
-    font-size: 70px;
-    color: #fc5e03;
+    margin-bottom: -7px;
 }
 
 p {
     font-family: 'Poppins', sans-serif;
+}
+
+.myName {
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    color: #fc5e03;
+}
+
+.specification {
+    font-weight: 600;
+    font-size: 20px;
+    color: #fc5e03;
 }
 
 .education {
@@ -23,6 +34,10 @@ p {
     font-weight: 600;
     font-size: 70px;
     color: #fc5e03;
+}
+
+.intromsg{
+    margin-top: 15px;
 }
 
 .carousel-item img {
@@ -35,4 +50,47 @@ p {
 
 .carousel-dark-bg {
     background-color: #000000;
+}
+
+.btn-contact, .btn-projects {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 5px 20px;
+    border-radius: 50px;
+    border: 3px solid #fc5e03;
+    background: transparent;
+    color: #fc5e03;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background 0.3s ease, color 0.3s ease;
+    text-decoration: none;
+}
+
+    .btn-contact:hover, .btn-projects:hover {
+        background: #fc5e03;
+        color: white; 
+    }
+
+    .btn-contact:active, .btn-projects:active {
+        transform: scale(0.97);
+    }
+
+
+.btn-projects {
+    margin-left: 16px;
+}
+
+.text-col {
+    padding-top: 120px;
+}
+
+.about-section {
+    background-color: #fc5e03;
+    padding: 60px 80px;
+    margin-top: 40px; 
+    width: 100%;
+    margin-left: auto; 
+    margin-right: auto;
 }

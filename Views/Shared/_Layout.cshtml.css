@@ -2,14 +2,35 @@
     padding-top: 2px;
     padding-bottom: 2px;
     background-color: #ffffff;
-    border-bottom: 3px solid #000000;
     font-family: 'Poppins', sans-serif;
     font-weight: 700;
+    
+    position: fixed; /* ← sticks in place while scrolling */
+    top: 0; /* ← sticks to the top */
+    width: 100%; /* ← spans full width */
+    z-index: 999; /* ← stays on top of other elements */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15); /* ← bottom shadow */
 }
 
     .custom-navbar .navbar-brand {
         color: #fc5e03;
+        font-weight: 700;
+        font-size: 1.3rem;
+        text-decoration: none;
     }
+
+    .custom-navbar .nav-link {
+        color: #fc5e03; 
+        font-weight: 700;
+        font-size: 0.85rem;
+        letter-spacing: 0.05em;
+        text-decoration: none;
+        padding: 0;
+    }
+
+        .custom-navbar .nav-link:hover {
+            color: #c44b00; 
+        }
 
 
 .footer {
@@ -20,3 +41,6 @@
   line-height: 60px;
 }
 
+body {
+    padding-top: 80px;
+}
