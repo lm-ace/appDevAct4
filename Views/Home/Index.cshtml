@@ -2,7 +2,7 @@
     ViewData["Title"] = "Home Page";
 }
 
-<div class="container"> 
+<div class="container" id="home">
     <div class="row gx-5">
         <div class="col-md-6 text-col">
             <img src="/images/482069039_669897609044414_8594393489899160471_n.jpg" class="rounded-3 custom-img" alt="photo">
@@ -15,20 +15,189 @@
 
             <h1 class="specification">Web Programmer</h1>
        
-             <p class="intromsg">I am always eager to learn and grow, and I hope to one day create something that makes a real difference in people's lives.</p>
+            <p class="intromsg">I am always eager to learn and grow, and I hope to one day create something that makes a real difference in people's lives.</p>
 
-             <a href="#contact" class="btn-contact">CONTACT</a>
+            <a href="#contact" class="btn-contact">CONTACT</a>
             <a href="#contact" class="btn-projects">PROJECTS</a>
         </div>
     </div>
 </div>
 
-<div class="about-section">
+<div class="about-section mt-70" id="about">
     <div class="row">
         <div class="col-md-4">
-            <h1 class="aboutcard-title">About Me</h1>
+            <h1 class="aboutcard-title-about">About</h1>
+            <h1 class="aboutcard-title-me">Me</h1>
         </div>
         <div class="col-md-8">
+            <div class="tab-switcher">
+                <button class="tab-btn active" onclick="switchTab(this,'education')">Education</button>
+                <button class="tab-btn" onclick="switchTab(this,'skills')">Skills</button>
+                <button class="tab-btn" onclick="switchTab(this,'certifications')">Certifications</button>
+            </div>
+
+            <div id="education" class="tab-content">
+                <p class="educBack">My <i class="educational">Educational  </i>  Background</p>
+
+                <div class="edu-card">
+                    <img src="images/ccis3.png" alt="PUP Logo" class="edu-logo">
+                    <div class="edu-info">
+                        <h3 class="edu-school">Polytechnic University of the Philippines</h3>
+                        <p class="edu-course">College of Computer and Information Sciences</p>
+                        <p class="edu-level">BACHELOR OF SCIENCE IN INFORMATION TECHNOLOGY • 2023 - PRESENT</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="edu-card">
+                    <img src="/images/PUPLogo.png" alt="PUP Logo" class="edu-logo">
+                    <div class="edu-info">
+                        <h3 class="edu-school">Polytechnic University of the Philippines</h3>
+                        <p class="edu-level">SENIOR HIGH SCHOOL • 2021 - 2023</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="edu-card">
+                    <img src="/images/lhs.png" alt="PUP Logo" class="edu-logo">
+                    <div class="edu-info">
+                        <h3 class="edu-school">Polytechnic University of the Philippines</h3>
+                        <p class="edu-level">LABORATORY HIGH SCHOOL • 2017 - 2021</p>
+                    </div>
+                </div>
+            </div>
+         
+            <div id="skills" class="tab-content" style="display:none;">
+    
+                <p class="skills-categ mt-3"><i>Designing</i></p>
+                <div class="skills-grid">
+                    <div class="skills-card">
+                        <img src="images/figma.png" alt="Figma" class="skill-logo">
+                        <p class="skill-desc">figma</p>
+                    </div>
+                    <div class="skills-card">
+                        <img src="images/canva.png" alt="Canva" class="skill-logo-canva">
+                        <p class="skill-desc">canva</p>
+                    </div>
+                    <div class="skills-card">
+                        <img src="images/adobe-photoshop.png" alt="Photoshop" class="skill-logo">
+                        <p class="skill-desc">photoshop</p>
+                    </div>
+                </div>
+
+                <p class="skills-categ"><i>Programming</i></p>
+                <div class="skills-grid">
+                    <div class="skills-card">
+                        <img src="images/Group 2.png" alt="Frontend" class="skill-logo-frontend">
+                        <p class="skill-desc">frontend</p>
+                    </div>
+                    <div class="skills-card">
+                        <img src="images/c-sharp.png" alt="C#" class="skill-logo">
+                        <p class="skill-desc">c#</p>
+                    </div>
+                    <div class="skills-card">
+                        <img src="images/java.png" alt="Java" class="skill-logo">
+                        <p class="skill-desc">java</p>
+                    </div>
+                    <div class="skills-card">
+                        <img src="images/Laravel.svg.png" alt="Laravel" class="skill-logo">
+                        <p class="skill-desc">laravel</p>
+                    </div>
+                </div>
+
+                <p class="skills-categ"><i>Data Analytics</i></p>
+                <div class="skills-grid">
+                    <div class="skills-card">
+                        <img src="images/python.png" alt="Python" class="skill-logo">
+                        <p class="skill-desc">python</p>
+                    </div>
+                    <div class="skills-card">
+                        <img src="images/programing.png" alt="mysQL" class="skill-logo">
+                        <p class="skill-desc">mySQL</p>
+                    </div>
+                    <div class="skills-card">
+                        <img src="images/logo.png" alt="msExcel" class="skill-logo">
+                        <p class="skill-desc">ms excel</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div id="certifications" class="tab-content" style="display:none;">
+
+                    <div id="certCarousel" class="carousel slide " data-bs-ride="false">
+                        <div class="carousel-inner">
+
+                            <!-- Certificate 1 -->
+                            <div class="carousel-item active">
+                                <div class="cert-wrapper">
+                                    <img src="/images/cert1.jpg" alt="Certificate 1" class="cert-img">
+                                </div>
+                            </div>
+
+                            <!-- Certificate 2 -->
+                            <div class="carousel-item">
+                                <div class="cert-wrapper">
+                                <img src="/images/cert2.jpg" alt="Certificate 2" class="cert-img">
+                                </div>
+                            </div>
+
+                            <!-- Certificate 3 -->
+                            <div class="carousel-item">
+                                <div class="cert-wrapper">
+                                <img src="/images/cert3.jpg" alt="Certificate 3" class="cert-img">
+                                </div>
+                            </div>
+
+                        <div class="carousel-item">
+                            <div class="cert-wrapper">
+                                <img src="/images/cert4.jpg" alt="Certificate 4" class="cert-img">
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="cert-wrapper">
+                                <img src="/images/cert5.jpg" alt="Certificate 5" class="cert-img">
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="cert-wrapper">
+                                <img src="/images/cert6.jpg" alt="Certificate 6" class="cert-img">
+                            </div>
+                        </div>
+
+                        </div>
+
+                        <!-- Left arrow -->
+                        <button class="carousel-control-prev cert-arrow" type="button" data-bs-target="#certCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+
+                        <!-- Right arrow -->
+                        <button class="carousel-control-next cert-arrow" type="button" data-bs-target="#certCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
         </div>
     </div>
 </div>
+
+<script>
+        function switchTab(clickedBtn, tabId) {
+        document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+        document.querySelectorAll('.tab-content').forEach(content => content.style.display = 'none');
+
+        clickedBtn.classList.add('active');
+
+        const activeTab = document.getElementById(tabId);
+        activeTab.style.display = 'block';
+        activeTab.classList.remove('animate');
+        void activeTab.offsetWidth;
+        activeTab.classList.add('animate');
+    }
+</script>
